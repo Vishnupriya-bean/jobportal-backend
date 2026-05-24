@@ -1,0 +1,23 @@
+# Dependencies
+node_modules
+
+# Environment (never commit real secrets)
+.env
+.env.local
+.env.*.local
+.env.production
+
+# Build output
+dist
+
+# Uploads (user-generated files)
+uploads/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
